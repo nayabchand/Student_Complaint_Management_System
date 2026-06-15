@@ -1,0 +1,90 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(39, 51, 56);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.logout-container {
+    background-color: #444;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.logout-message h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #007bff;
+}
+
+.logout-message p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.login-link {
+    display: inline-block;
+    background-color: #007bff;
+    padding: 12px 20px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    font-size: 1rem;
+}
+
+.login-link:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .logout-container {
+        padding: 30px;
+    }
+
+    .logout-message h2 {
+        font-size: 1.8rem;
+    }
+
+    .logout-message p {
+        font-size: 0.9rem;
+    }
+
+    .login-link {
+        font-size: 0.9rem;
+        padding: 10px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logout-container {
+        padding: 20px;
+    }
+
+    .logout-message h2 {
+        font-size: 1.5rem;
+    }
+
+    .logout-message p {
+        font-size: 0.8rem;
+    }
+
+    .login-link {
+        font-size: 0.8rem;
+        padding: 8px 15px;
+    }
+}

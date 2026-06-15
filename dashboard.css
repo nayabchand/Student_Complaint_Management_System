@@ -1,0 +1,167 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    height: 100vh;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+}
+
+.container {
+    display: flex;
+    width: 100%;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #343a40;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+.header .logo {
+    font-size: 1.2rem;
+}
+
+.notification-icon {
+    font-size: 1.5rem;
+}
+
+.sidebar-toggle {
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    background-color: #343a40;
+    color: white;
+    padding-top: 60px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    transition: transform 0.3s ease;
+}
+
+.sidebar.hidden {
+    transform: translateX(-100%);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 20px;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.sidebar ul li a.logout {
+    color: red;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 200px; /* Adjust for sidebar width */
+    padding: 80px 20px 20px 20px;
+    flex: 1;
+    background-color: rgb(39, 51, 56);
+    transition: margin-left 0.3s ease;
+}
+
+.sidebar.hidden + .main-content {
+    margin-left: 0;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    flex: 1 1 calc(50% - 20px);
+    margin: 10px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+}
+
+.stat-box span {
+    font-size: 0.8rem;
+    display: block;
+    margin-top: 10px;
+}
+
+.stat-box.total {
+    background-color: #007bff;
+}
+
+.stat-box.open {
+    background-color: #ffc107;
+}
+
+.stat-box.closed {
+    background-color: #28a745;
+}
+
+.stat-box.dropped {
+    background-color: #dc3545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        padding: 0 10px;
+    }
+
+    .sidebar {
+        width: 150px;
+    }
+
+    .main-content {
+        margin-left: 150px;
+    }
+
+    .stat-box {
+        flex: 1 1 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        font-size: 0.9rem;
+    }
+
+    .stat-box {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+}

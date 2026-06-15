@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Management System</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+            <div class="logo " style="font-family:Arial, Helvetica, sans-serif" ><h4>Complaint Management System</h4></div>
+            <div class="notification-icon">🔔</div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar hidden" id="sidebar">
+            <ul>
+                <li><a href="student_profile.html">Student Profile</a></li>
+                <li><a href="add_complaint.html">Add Complaint</a></li>
+                <li><a href="complaint_status.html">Complaint Status</a></li>
+                <li><a href="complaint_history.html">Complaint History</a></li>
+                <li><a href="add_feedback.html">Add Feedback</a></li>
+                <li><a href="logout.html" class="logout">Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content" style="background-color: rgb(39, 51, 56);">
+            <div class="stats">
+                <div class="stat-box total">34<br><span>Total Complaints</span></div>
+                <div class="stat-box open">8<br><span>Open Complaints</span></div>
+                <div class="stat-box closed">24<br><span>Closed Complaints</span></div>
+                <div class="stat-box dropped">165<br><span>Dropped Complaints</span></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

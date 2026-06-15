@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="student_profile.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+            <div class="logo"><h4>Complaint Management System</h4></div>
+            <div class="notification-icon">🔔</div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar hidden" id="sidebar">
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="student_profile.html" class="active">Student Profile</a></li>
+                <li><a href="add_complaint.html">Add Complaint</a></li>
+                <li><a href="complaint_status.html">Complaint Status</a></li>
+                <li><a href="complaint_history.html">Complaint History</a></li>
+                <li><a href="add_feedback.html">Add Feedback</a></li>
+                <li><a href="logout.html" class="logout">Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <h2>Student Profile</h2>
+            <div class="profile-card">
+                <img src="profile.jpg" alt="Student Photo" class="profile-photo">
+                <div class="profile-details">
+                    <p><strong>Name:</strong> John Doe</p>
+                    <p><strong>Roll Number:</strong> 123456</p>
+                    <p><strong>Email:</strong> johndoe@example.com</p>
+                    <p><strong>Phone:</strong> +1234567890</p>
+                    <p><strong>Department:</strong> Computer Science</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

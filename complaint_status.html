@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Status</title>
+    <link rel="stylesheet" href="complaint_status.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+            <div class="logo"><h4>Complaint Management System</h4></div>
+            <div class="notification-icon">🔔</div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar hidden" id="sidebar">
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="student_profile.html">Student Profile</a></li>
+                <li><a href="add_complaint.html">Add Complaint</a></li>
+                <li><a href="complaint_status.html" class="active">Complaint Status</a></li>
+                <li><a href="complaint_history.html">Complaint History</a></li>
+                <li><a href="add_feedback.html">Add Feedback</a></li>
+                <li><a href="logout.html" class="logout">Logout</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <h2>Complaint Status</h2>
+            <table class="status-table">
+                <thead>
+                    <tr>
+                        <th>Complaint ID</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Date Submitted</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Broken Chair</td>
+                        <td>Infrastructure</td>
+                        <td class="status open">Open</td>
+                        <td>2024-12-10</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Noisy Neighbors</td>
+                        <td>Hostel</td>
+                        <td class="status closed">Closed</td>
+                        <td>2024-12-08</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Low Wi-Fi Speed</td>
+                        <td>Others</td>
+                        <td class="status in-progress">In Progress</td>
+                        <td>2024-12-07</td>
+                    </tr>
+                </tbody>
+            </table>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
